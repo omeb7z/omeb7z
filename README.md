@@ -1,16 +1,43 @@
-## Hi there 👋
+Hi, I'm Omar 
 
-<!--
-**omeb7z/omeb7z** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Computer Science Student at EST 
 
-Here are some ideas to get you started:
+💻 Passionate about Software Development and CYber Security
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ Technologies & Skills
+
+- Java
+- SQL
+- Python
+- Object-Oriented Programming (OOP)
+- Algorithms & Data Structures
+- Git & GitHub
+- C
+
+ Current Learning
+
+- Java Advanced Concepts
+- Database Design & SQL
+- Software Engineering
+- GUI Development with Java Swing
+
+ Goals
+
+- Build practical software projects
+- Improve my programming skills
+- Continue my studies in Engineering School (ENSIAS or ENIAD OR ENSA )
+
+ Featured Projects
+
+### Student Management System
+Java application for managing students and grades.
+
+### Java OOP Exercises
+Practice projects covering inheritance, polymorphism, and encapsulation.
+
+### C Basics
+Collection of C exercises and programming fundamentals.
+
+ Contact Me
+
+- LinkedIn: www.linkedin.com/in/moussaid-omar-29a68628a/
