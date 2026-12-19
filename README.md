@@ -40,4 +40,5 @@ Collection of C exercises and programming fundamentals.
 
  Contact Me
 
-- LinkedIn: www.linkedin.com/in/moussaid-omar-29a68628a/
+- LinkedIn: https://www.linkedin.com/in/omar-moussaid-a03437457/
+- 
