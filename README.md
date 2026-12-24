@@ -2,7 +2,7 @@
 
 I'm a Génie Informatique student at EST Beni Mellal, based in Fès. I like building web applications end to end, then testing how they could break.
 
-**I'm looking for an internship.** [Email me](mailto:omarmoussaid208@gmail.com) or find me on [LinkedIn](https://linkedin.com/in/moussaid-omar-29a68628a).
+**I'm looking for an internship.** [Email me](mailto:omarmoussaid208@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/omar-moussaid-a03437457/).
 
 ## SkillSwap Campus
 
